@@ -86,9 +86,13 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
     fetchChecklistsRealizados(currentPage);
-});
 
-function verDetalles(id) {
-    localStorage.setItem('selectedChecklistId', id);
-    window.location.href = 'detalleChecklist.html';
-}
+    window.verDetalles = function(id) {
+        localStorage.setItem('selectedChecklistId', id);
+        window.location.href = 'detalleChecklist.html';
+    };
+
+    window.goBack = function() {
+        window.location.href = 'home.html';
+    };
+});

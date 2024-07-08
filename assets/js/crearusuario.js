@@ -14,12 +14,13 @@ $(document).ready(function () {
     }
 
     function showNotification(message, type) {
+        hideSpinner(); // Hide spinner before showing notification
         Swal.fire({
             text: message,
             icon: type,
             timer: 2000,
             showConfirmButton: false,
-            position: 'bottom-end'
+            position: 'center' // Ensure the notification appears in the center
         });
     }
 
@@ -70,13 +71,11 @@ $(document).ready(function () {
             headers: headers,
             data: JSON.stringify(nuevoUsuario),
             success: function () {
-                hideSpinner();
                 showNotification('Usuario creado exitosamente', 'success');
                 $('#crearUsuarioForm')[0].reset();
                 loadUsuarios();
             },
             error: function () {
-                hideSpinner();
                 showNotification('Error al crear el usuario', 'error');
             }
         });
@@ -103,12 +102,10 @@ $(document).ready(function () {
                     headers: headers,
                     data: JSON.stringify({ tipo_usuario: result.value }),
                     success: function () {
-                        hideSpinner();
                         showNotification('Permisos de usuario actualizados', 'success');
                         loadUsuarios();
                     },
                     error: function () {
-                        hideSpinner();
                         showNotification('Error al actualizar permisos', 'error');
                     }
                 });
@@ -134,12 +131,10 @@ $(document).ready(function () {
                     method: 'DELETE',
                     headers: headers,
                     success: function () {
-                        hideSpinner();
                         showNotification('Usuario eliminado exitosamente', 'success');
                         loadUsuarios();
                     },
                     error: function () {
-                        hideSpinner();
                         showNotification('Error al eliminar el usuario', 'error');
                     }
                 });
@@ -164,11 +159,9 @@ $(document).ready(function () {
                     headers: headers,
                     data: JSON.stringify({ nueva_contraseña: result.value }),
                     success: function () {
-                        hideSpinner();
                         showNotification('Contraseña actualizada exitosamente', 'success');
                     },
                     error: function () {
-                        hideSpinner();
                         showNotification('Error al actualizar la contraseña', 'error');
                     }
                 });
