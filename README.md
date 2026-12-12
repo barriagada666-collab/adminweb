@@ -1,7 +1,6 @@
 # adminweb
 
-[![Pages](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/adminweb/static.yml?branch=main&label=Pages&logo=github&style=for-the-badge&labelColor=4f46e5)](https://github.com/barriagada666-collab/adminweb/actions/workflows/static.yml) [![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&labelColor=14532d&logo=node.js&logoColor=white)](https://github.com/barriagada666-collab)
-
+[![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&labelColor=14532d&logo=node.js&logoColor=white)](https://github.com/barriagada666-collab) [![Pages](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/adminweb/static.yml?branch=main&label=Pages&logo=github&style=for-the-badge&labelColor=4f46e5)](https://github.com/barriagada666-collab/adminweb/actions/workflows/static.yml)
 
 Panel web de administración para el sistema Indemin. Es un sitio **estático** (HTML, CSS y JavaScript vanilla) que sirve de frontend para gestionar usuarios y listas de verificación (checklists).
 
